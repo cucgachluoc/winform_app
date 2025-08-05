@@ -1,0 +1,700 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|c:\\users\\heoko\\source\\repos\\windowsformsapp3\\windowsformsapp3\\radethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\radethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chinhsuacauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chinhsuacauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chinhsuakythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chinhsuakythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\danhsachcauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\danhsachcauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\danhsachkythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\danhsachkythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chinhsuacauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chinhsuacauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chinhsuakythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chinhsuakythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\classdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\classdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chinhsuacauhoi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chinhsuacauhoi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chonbaithi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chonbaithi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\teacherdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\teacherdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\danhsachkythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\danhsachkythi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\examsdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\examsdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\examdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\examdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\classbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\classbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\danhsachcauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\danhsachcauhoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\exambul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\exambul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\radethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\radethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\chonbaithi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\chonbaithi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\lambai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\lambai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\windowsformsapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB68C86F-8811-4E7F-AD6A-1D440BA11D85}|WindowsFormsApp3\\WindowsFormsApp3.csproj|solutionrelative:windowsformsapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\userbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\userbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\studentbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\studentbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\buls\\resultbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC307BBF-4863-4711-B980-3546FD32C07A}|BULs\\BULs.csproj|solutionrelative:buls\\resultbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\resultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\resultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\questiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\questiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dtos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2DC4E132-A6D7-4CC2-911B-F4262A356CCB}|DTOs\\DTOs.csproj|solutionrelative:dtos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\dals\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2516116C-48CC-4085-9116-CD13D6ABDBFE}|DALs\\DALs.csproj|solutionrelative:dals\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "chinhsuakythi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuakythi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chinhsuakythi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuakythi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\chinhsuakythi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T18:18:31.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chinhsuacauhoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuacauhoi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chinhsuacauhoi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuacauhoi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\chinhsuacauhoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T15:42:56.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lambai.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\lambai.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\lambai.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\lambai.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\lambai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T01:08:14.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "radethi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\radethi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\radethi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\radethi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\radethi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-04T08:07:31.879Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "danhsachcauhoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachcauhoi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\danhsachcauhoi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachcauhoi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\danhsachcauhoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T13:16:01.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "danhsachkythi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachkythi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\danhsachkythi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachkythi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\danhsachkythi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T06:56:58.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "chinhsuacauhoi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuacauhoi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chinhsuacauhoi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuacauhoi.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\chinhsuacauhoi.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T16:19:50.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dangnhap.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\dangnhap.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\dangnhap.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\dangnhap.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\dangnhap.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAApwDcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-27T14:04:28.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "dangnhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\dangnhap.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\dangnhap.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\dangnhap.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\dangnhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-27T14:04:27.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "chinhsuakythi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuakythi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chinhsuakythi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuakythi.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\chinhsuakythi.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwFQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T17:09:51.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "classDAL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\classDAL.cs",
+              "RelativeDocumentMoniker": "DALs\\classDAL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\classDAL.cs",
+              "RelativeToolTip": "DALs\\classDAL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T07:36:29.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "chinhsuacauhoi.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuacauhoi.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chinhsuacauhoi.Designer.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chinhsuacauhoi.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\chinhsuacauhoi.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T00:34:46.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "chonbaithi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chonbaithi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chonbaithi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chonbaithi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp3\\chonbaithi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-27T08:44:51.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "teacherDAL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\teacherDAL.cs",
+              "RelativeDocumentMoniker": "DALs\\teacherDAL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\teacherDAL.cs",
+              "RelativeToolTip": "DALs\\teacherDAL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T19:51:24.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "danhsachkythi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachkythi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\danhsachkythi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachkythi.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\danhsachkythi.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAhwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T07:46:53.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "examsDAL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\examsDAL.cs",
+              "RelativeDocumentMoniker": "DALs\\examsDAL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\examsDAL.cs",
+              "RelativeToolTip": "DALs\\examsDAL.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswH0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T07:36:45.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "classBUL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\classBUL.cs",
+              "RelativeDocumentMoniker": "BULs\\classBUL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\classBUL.cs",
+              "RelativeToolTip": "BULs\\classBUL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T18:10:17.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "examDTO.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\examDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\examDTO.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\examDTO.cs",
+              "RelativeToolTip": "DTOs\\examDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T19:21:59.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "danhsachcauhoi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachcauhoi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\danhsachcauhoi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\danhsachcauhoi.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\danhsachcauhoi.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAewDcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T13:16:04.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "examBUL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\examBUL.cs",
+              "RelativeDocumentMoniker": "BULs\\examBUL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\examBUL.cs",
+              "RelativeToolTip": "BULs\\examBUL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T07:57:56.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "radethi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\radethi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\radethi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\radethi.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\radethi.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAArwDgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T15:42:25.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\Form1.cs",
+              "RelativeDocumentMoniker": "BULs\\Form1.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\Form1.cs [Design]",
+              "RelativeToolTip": "BULs\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:09:21.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "chonbaithi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chonbaithi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\chonbaithi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\chonbaithi.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\chonbaithi.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA3wFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T01:05:01.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "lambai.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\lambai.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\lambai.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\lambai.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\lambai.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwCYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T13:40:10.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "studentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\studentDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\studentDTO.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\studentDTO.cs",
+              "RelativeToolTip": "DTOs\\studentDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:38:43.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "lambai.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\lambai.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\lambai.Designer.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\lambai.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\lambai.Designer.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAUwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-04T01:48:18.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "userDAL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\userDAL.cs",
+              "RelativeDocumentMoniker": "DALs\\userDAL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\userDAL.cs",
+              "RelativeToolTip": "DALs\\userDAL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T07:32:20.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "teacherDTO.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\teacherDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\teacherDTO.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\teacherDTO.cs",
+              "RelativeToolTip": "DTOs\\teacherDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:53:13.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "userDTO.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\userDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\userDTO.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\userDTO.cs",
+              "RelativeToolTip": "DTOs\\userDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:49:58.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "studentDAL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\studentDAL.cs",
+              "RelativeDocumentMoniker": "DALs\\studentDAL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\studentDAL.cs",
+              "RelativeToolTip": "DALs\\studentDAL.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAD4vx4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T00:18:53.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp3\\Program.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\WindowsFormsApp3\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp3\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T14:45:19.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "userBUL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\userBUL.cs",
+              "RelativeDocumentMoniker": "BULs\\userBUL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\userBUL.cs",
+              "RelativeToolTip": "BULs\\userBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-27T08:36:14.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "studentBUL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\studentBUL.cs",
+              "RelativeDocumentMoniker": "BULs\\studentBUL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\studentBUL.cs",
+              "RelativeToolTip": "BULs\\studentBUL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T08:10:27.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\Program.cs",
+              "RelativeDocumentMoniker": "BULs\\Program.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\Program.cs",
+              "RelativeToolTip": "BULs\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-27T08:36:19.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "resultBUL.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\resultBUL.cs",
+              "RelativeDocumentMoniker": "BULs\\resultBUL.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\BULs\\resultBUL.cs",
+              "RelativeToolTip": "BULs\\resultBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T17:12:08.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\Program.cs",
+              "RelativeDocumentMoniker": "DALs\\Program.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\Program.cs",
+              "RelativeToolTip": "DALs\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-27T08:34:39.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ketnoi.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\ketnoi.cs",
+              "RelativeDocumentMoniker": "DALs\\ketnoi.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\ketnoi.cs",
+              "RelativeToolTip": "DALs\\ketnoi.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:10:47.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "resultDTO.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\resultDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\resultDTO.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\resultDTO.cs",
+              "RelativeToolTip": "DTOs\\resultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:51:45.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "questionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\questionDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\questionDTO.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\questionDTO.cs",
+              "RelativeToolTip": "DTOs\\questionDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAzwBcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:50:45.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\Form1.cs",
+              "RelativeDocumentMoniker": "DTOs\\Form1.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DTOs\\Form1.cs [Design]",
+              "RelativeToolTip": "DTOs\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:09:45.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\Form1.cs",
+              "RelativeDocumentMoniker": "DALs\\Form1.cs",
+              "ToolTip": "C:\\Users\\heoko\\source\\repos\\WindowsFormsApp3\\DALs\\Form1.cs [Design]",
+              "RelativeToolTip": "DALs\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T16:09:33.94Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

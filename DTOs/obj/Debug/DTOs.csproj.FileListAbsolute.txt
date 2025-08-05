@@ -1,0 +1,9 @@
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\bin\Debug\DTOs.exe.config
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\bin\Debug\DTOs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\bin\Debug\DTOs.pdb
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\obj\Debug\DTOs.csproj.AssemblyReference.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\obj\Debug\DTOs.Properties.Resources.resources
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\obj\Debug\DTOs.csproj.GenerateResource.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\obj\Debug\DTOs.csproj.CoreCompileInputs.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\obj\Debug\DTOs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\DTOs\obj\Debug\DTOs.pdb

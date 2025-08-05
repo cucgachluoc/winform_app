@@ -1,0 +1,16 @@
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\BULs.exe.config
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\BULs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\BULs.pdb
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\DALs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\DTOs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\DALs.pdb
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\DALs.exe.config
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\DTOs.pdb
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\bin\Debug\DTOs.exe.config
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.csproj.AssemblyReference.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.Properties.Resources.resources
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.csproj.GenerateResource.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.csproj.CoreCompileInputs.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.csproj.Up2Date
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\BULs\obj\Debug\BULs.pdb

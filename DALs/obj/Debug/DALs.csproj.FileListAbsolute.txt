@@ -1,0 +1,13 @@
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\bin\Debug\DALs.exe.config
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\bin\Debug\DALs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\bin\Debug\DALs.pdb
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\bin\Debug\DTOs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\bin\Debug\DTOs.pdb
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\bin\Debug\DTOs.exe.config
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.csproj.AssemblyReference.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.Properties.Resources.resources
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.csproj.GenerateResource.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.csproj.CoreCompileInputs.cache
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.csproj.Up2Date
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.exe
+C:\Users\heoko\source\repos\WindowsFormsApp3\DALs\obj\Debug\DALs.pdb
